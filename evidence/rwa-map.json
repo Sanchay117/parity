@@ -15,17 +15,17 @@
           "rwa_rank": 4,
           "has_tokens": true,
           "first_historical_data": "2003-09-07T04:00:00.000Z",
-          "last_historical_data": "2026-11-27T21:59:00.000Z"
+          "last_historical_data": "2026-11-30T13:42:00.000Z"
         }
       ],
       "total_size": 4686,
       "has_more": true
     },
     "status": {
-      "timestamp": "2026-11-30T00:19:47.200Z",
+      "timestamp": "2026-11-30T13:44:23.024Z",
       "error_code": "0",
       "error_message": "",
-      "elapsed": 3,
+      "elapsed": 2,
       "credit_count": 0
     }
   }
