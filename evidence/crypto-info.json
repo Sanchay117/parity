@@ -1,32 +1,17 @@
 {
-  "request": "GET https://pro-api.coinmarketcap.com/v2/cryptocurrency/info?id=42957%2C42958&skip_invalid=true&aux=logo%2Cplatform",
+  "request": "GET https://pro-api.coinmarketcap.com/v2/cryptocurrency/info?id=42549%2C42543&skip_invalid=true&aux=logo%2Cplatform",
   "headers": {
     "X-CMC_PRO_API_KEY": "<redacted>"
   },
   "response": {
     "data": {
-      "42957": {
-        "id": 42957,
-        "name": "Bilibili Inc (Derivatives)",
-        "symbol": "BILI",
+      "42543": {
+        "id": 42543,
+        "name": "ServiceNow, Inc. Tokenized Stock (Coinbase)",
+        "symbol": "NOWc",
         "category": "token",
-        "slug": "bilibili-inc-derivatives",
-        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/42957.png",
-        "subreddit": "",
-        "tag-names": null,
-        "tag-groups": null,
-        "platform": null,
-        "twitter_username": "",
-        "is_hidden": 0,
-        "infinite_supply": false
-      },
-      "42958": {
-        "id": 42958,
-        "name": "Li Auto Inc (Derivatives)",
-        "symbol": "LI",
-        "category": "token",
-        "slug": "li-auto-inc-derivatives",
-        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/42958.png",
+        "slug": "servicenow-inc-tokenized-stock-coinbase",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/42543.png",
         "subreddit": "",
         "tag-names": [
           "DeFi",
@@ -38,17 +23,80 @@
           "CATEGORY",
           "… 3 more"
         ],
-        "platform": null,
+        "platform": {
+          "id": "27716",
+          "name": "Base",
+          "symbol": "-",
+          "slug": "base",
+          "token_address": "0xb20000000000000000000082cd2c7801305808df"
+        },
         "twitter_username": "",
         "is_hidden": 0,
+        "contract_address": [
+          {
+            "contract_address": "0xb20000000000000000000082cd2c7801305808df",
+            "platform": {
+              "name": "Base",
+              "coin": {
+                "id": "27716",
+                "name": "Base",
+                "symbol": "-",
+                "slug": "base"
+              }
+            }
+          }
+        ],
+        "infinite_supply": false
+      },
+      "42549": {
+        "id": 42549,
+        "name": "Berkshire Hathaway Inc. Class B Tokenized Stock (Coinbase)",
+        "symbol": "BRK.Bc",
+        "category": "token",
+        "slug": "berkshire-hathaway-inc-class-b-tokenized-stock-coinbase",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/42549.png",
+        "subreddit": "",
+        "tag-names": [
+          "DeFi",
+          "Tokenized Stock",
+          "… 3 more"
+        ],
+        "tag-groups": [
+          "CATEGORY",
+          "CATEGORY",
+          "… 3 more"
+        ],
+        "platform": {
+          "id": "27716",
+          "name": "Base",
+          "symbol": "-",
+          "slug": "base",
+          "token_address": "0xb20000000000000000000024170488e788cbbcb4"
+        },
+        "twitter_username": "",
+        "is_hidden": 0,
+        "contract_address": [
+          {
+            "contract_address": "0xb20000000000000000000024170488e788cbbcb4",
+            "platform": {
+              "name": "Base",
+              "coin": {
+                "id": "27716",
+                "name": "Base",
+                "symbol": "-",
+                "slug": "base"
+              }
+            }
+          }
+        ],
         "infinite_supply": false
       }
     },
     "status": {
-      "timestamp": "2026-12-01T05:49:37.170Z",
+      "timestamp": "2026-12-02T02:36:21.276Z",
       "error_code": 0,
       "error_message": null,
-      "elapsed": 14,
+      "elapsed": 6,
       "credit_count": 1,
       "notice": null
     }
