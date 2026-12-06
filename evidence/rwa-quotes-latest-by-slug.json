@@ -5,10 +5,10 @@
   },
   "response": {
     "status": {
-      "timestamp": "2026-12-05T18:01:43.709Z",
+      "timestamp": "2026-12-06T00:07:55.872Z",
       "error_code": "4001",
       "error_message": "Invalid parameter.",
-      "elapsed": 1,
+      "elapsed": 2,
       "credit_count": 0,
       "category": "VALIDATION",
       "error_detail": "Invalid value for \"rwa_slug\": \"honeywell\""
