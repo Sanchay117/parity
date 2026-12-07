@@ -5,7 +5,7 @@
   },
   "response": {
     "status": {
-      "timestamp": "2026-12-07T08:30:51.591Z",
+      "timestamp": "2026-12-07T22:53:46.889Z",
       "error_code": "4001",
       "error_message": "Invalid parameter.",
       "elapsed": 1,
