@@ -16,20 +16,20 @@
             {
               "symbol": "USD",
               "crypto_id": 2781,
-              "average_tokenized_price": 3783.684669438959,
-              "tokenized_market_cap": 4632050591.660685,
-              "tokenized_volume_24h": 257808329.7099306,
-              "last_updated": "2026-12-07T00:14:05.000Z"
+              "average_tokenized_price": 3758.694307901809,
+              "tokenized_market_cap": 4601281517.480547,
+              "tokenized_volume_24h": 359375778.6898433,
+              "last_updated": "2026-12-07T08:30:02.000Z"
             }
           ],
           "rwa_id": 1,
           "asset_type": "commodity",
           "rwa_rank": 1,
           "has_tokens": true,
-          "average_tokenized_price": 3783.684669438959,
-          "tokenized_market_cap": 4632050591.660685,
-          "tokenized_volume_24h": 257808329.7099306,
-          "last_updated": "2026-12-07T00:15:11.000Z"
+          "average_tokenized_price": 3758.694307901809,
+          "tokenized_market_cap": 4601281517.480547,
+          "tokenized_volume_24h": 359375778.6898433,
+          "last_updated": "2026-12-07T08:30:15.000Z"
         },
         {
           "name": "Nvidia Corp",
@@ -39,29 +39,29 @@
             {
               "symbol": "USD",
               "crypto_id": 2781,
-              "average_tokenized_price": 139.7543911790711,
-              "tokenized_market_cap": 366997722.3544228,
-              "tokenized_volume_24h": 186644188.275491,
-              "last_updated": "2026-12-07T00:14:05.000Z"
+              "average_tokenized_price": 136.70757254725694,
+              "tokenized_market_cap": 362854124.9334633,
+              "tokenized_volume_24h": 209369847.40694848,
+              "last_updated": "2026-12-07T08:30:02.000Z"
             }
           ],
           "rwa_id": 2,
           "asset_type": "stock",
           "rwa_rank": 5,
           "has_tokens": true,
-          "average_tokenized_price": 139.7543911790711,
-          "tokenized_market_cap": 366997722.3544228,
-          "tokenized_volume_24h": 186644188.275491,
-          "last_updated": "2026-12-07T00:15:11.000Z"
+          "average_tokenized_price": 136.70757254725694,
+          "tokenized_market_cap": 362854124.9334633,
+          "tokenized_volume_24h": 209369847.40694848,
+          "last_updated": "2026-12-07T08:30:15.000Z"
         },
         "… 248 more"
       ]
     },
     "status": {
-      "timestamp": "2026-12-07T00:15:37.331Z",
+      "timestamp": "2026-12-07T08:30:43.281Z",
       "error_code": "0",
       "error_message": "",
-      "elapsed": 59,
+      "elapsed": 12,
       "credit_count": 1
     }
   }
