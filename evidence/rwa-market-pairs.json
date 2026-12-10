@@ -5,7 +5,7 @@
   },
   "response": {
     "status": {
-      "timestamp": "2026-12-09T11:27:58.117Z",
+      "timestamp": "2026-12-10T03:05:55.637Z",
       "error_code": "1006",
       "error_message": "Your API Key subscription plan doesn't support this endpoint.",
       "elapsed": 0,
