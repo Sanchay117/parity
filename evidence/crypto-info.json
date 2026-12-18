@@ -1,40 +1,40 @@
 {
-  "request": "GET https://pro-api.coinmarketcap.com/v2/cryptocurrency/info?id=43072%2C43073%2C42764%2C42742%2C42357%2C39314%2C42359&skip_invalid=true&aux=logo%2Cplatform",
+  "request": "GET https://pro-api.coinmarketcap.com/v2/cryptocurrency/info?id=43080&skip_invalid=true&aux=logo%2Cplatform",
   "headers": {
     "X-CMC_PRO_API_KEY": "<redacted>"
   },
   "response": {
     "data": {
-      "39314": {
-        "id": 39314,
-        "name": "Snap Tokenized Stock (Ondo)",
-        "symbol": "SNAPon",
+      "43080": {
+        "id": 43080,
+        "name": "Bilibili tokenized stock (xStock)",
+        "symbol": "BILIx",
         "category": "token",
-        "slug": "snap-tokenized-stock-ondo",
-        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/39314.png",
+        "slug": "bilibili-tokenized-stock-xstock",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/43080.png",
         "subreddit": "",
         "tag-names": [
+          "DeFi",
           "Ethereum Ecosystem",
-          "Solana Ecosystem",
-          "… 3 more"
+          "… 7 more"
         ],
         "tag-groups": [
+          "CATEGORY",
           "PLATFORM",
-          "PLATFORM",
-          "… 3 more"
+          "… 7 more"
         ],
         "platform": {
           "id": "1027",
           "name": "Ethereum",
           "symbol": "ETH",
           "slug": "ethereum",
-          "token_address": "0xb2924278cc92e60db9b673d6a311d7a331dd703d"
+          "token_address": "0x3bDC0A42d9e1c64E9A95f0F3C4515B486b466360"
         },
-        "twitter_username": "ondofinance",
+        "twitter_username": "xStocksFi",
         "is_hidden": 0,
         "contract_address": [
           {
-            "contract_address": "0xb2924278cc92e60db9b673d6a311d7a331dd703d",
+            "contract_address": "0x3bDC0A42d9e1c64E9A95f0F3C4515B486b466360",
             "platform": {
               "name": "Ethereum",
               "coin": {
@@ -46,245 +46,27 @@
             }
           },
           {
-            "contract_address": "a2cXfonVgQ6cKB4Lm8YZsPry39VZSA562bwmRSiondo",
+            "contract_address": "0x3bDC0A42d9e1c64E9A95f0F3C4515B486b466360",
             "platform": {
-              "name": "Solana",
+              "name": "BNB Smart Chain (BEP20)",
               "coin": {
-                "id": "5426",
-                "name": "Solana",
-                "symbol": "SOL",
-                "slug": "solana"
+                "id": "1839",
+                "name": "BNB",
+                "symbol": "BNB",
+                "slug": "bnb"
               }
             }
           },
           "… 1 more"
         ],
-        "infinite_supply": false
-      },
-      "42357": {
-        "id": 42357,
-        "name": "Galaxy Digital Tokenized Stock (Robinhood)",
-        "symbol": "GLXY",
-        "category": "token",
-        "slug": "galaxy-digital-inc",
-        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/42357.png",
-        "subreddit": "",
-        "tag-names": [
-          "DeFi",
-          "Tokenized Stock",
-          "… 3 more"
-        ],
-        "tag-groups": [
-          "CATEGORY",
-          "CATEGORY",
-          "… 3 more"
-        ],
-        "platform": {
-          "id": "40670",
-          "name": "Robinhood",
-          "symbol": "-",
-          "slug": "robinhood-placeholder",
-          "token_address": "0x2d427692e928fa156ec22acfabafa0447c5805b7"
-        },
-        "twitter_username": "",
-        "is_hidden": 0,
-        "contract_address": [
-          {
-            "contract_address": "0x2d427692e928fa156ec22acfabafa0447c5805b7",
-            "platform": {
-              "name": "Robinhood Chain",
-              "coin": {
-                "id": "40670",
-                "name": "Robinhood",
-                "symbol": "-",
-                "slug": "robinhood-placeholder"
-              }
-            }
-          }
-        ],
-        "infinite_supply": false
-      },
-      "42359": {
-        "id": 42359,
-        "name": "Snap Tokenized Stock (Robinhood)",
-        "symbol": "SNAP",
-        "category": "token",
-        "slug": "snap-tokenized-stock-robinhood",
-        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/42359.png",
-        "subreddit": "",
-        "tag-names": [
-          "DeFi",
-          "Tokenized Stock",
-          "… 3 more"
-        ],
-        "tag-groups": [
-          "CATEGORY",
-          "CATEGORY",
-          "… 3 more"
-        ],
-        "platform": {
-          "id": "40670",
-          "name": "Robinhood",
-          "symbol": "-",
-          "slug": "robinhood-placeholder",
-          "token_address": "0xf6589f11bc40b669e584073f428b05562f568733"
-        },
-        "twitter_username": "",
-        "is_hidden": 0,
-        "contract_address": [
-          {
-            "contract_address": "0xf6589f11bc40b669e584073f428b05562f568733",
-            "platform": {
-              "name": "Robinhood Chain",
-              "coin": {
-                "id": "40670",
-                "name": "Robinhood",
-                "symbol": "-",
-                "slug": "robinhood-placeholder"
-              }
-            }
-          }
-        ],
-        "infinite_supply": false
-      },
-      "42742": {
-        "id": 42742,
-        "name": "Snowflake Inc. Tokenized Stock (Coinbase)",
-        "symbol": "SNOWc",
-        "category": "token",
-        "slug": "snowflake-inc-tokenized-stock-coinbase",
-        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/42742.png",
-        "subreddit": "",
-        "tag-names": [
-          "DeFi",
-          "Tokenized Stock",
-          "… 3 more"
-        ],
-        "tag-groups": [
-          "CATEGORY",
-          "CATEGORY",
-          "… 3 more"
-        ],
-        "platform": {
-          "id": "27716",
-          "name": "Base",
-          "symbol": "-",
-          "slug": "base",
-          "token_address": "0xB2000000000000000000004AcDC9A922FCfBCc7f"
-        },
-        "twitter_username": "",
-        "is_hidden": 0,
-        "contract_address": [
-          {
-            "contract_address": "0xB2000000000000000000004AcDC9A922FCfBCc7f",
-            "platform": {
-              "name": "Base",
-              "coin": {
-                "id": "27716",
-                "name": "Base",
-                "symbol": "-",
-                "slug": "base"
-              }
-            }
-          }
-        ],
-        "infinite_supply": false
-      },
-      "42764": {
-        "id": 42764,
-        "name": "Adobe Inc. Tokenized Stock (Coinbase)",
-        "symbol": "ADBEc",
-        "category": "token",
-        "slug": "adobe-inc-tokenized-stock-coinbase",
-        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/42764.png",
-        "subreddit": "",
-        "tag-names": [
-          "DeFi",
-          "Tokenized Stock",
-          "… 3 more"
-        ],
-        "tag-groups": [
-          "CATEGORY",
-          "CATEGORY",
-          "… 3 more"
-        ],
-        "platform": {
-          "id": "27716",
-          "name": "Base",
-          "symbol": "-",
-          "slug": "base",
-          "token_address": "0xB20000000000000000000034533Ed3961f222Cd4"
-        },
-        "twitter_username": "",
-        "is_hidden": 0,
-        "contract_address": [
-          {
-            "contract_address": "0xB20000000000000000000034533Ed3961f222Cd4",
-            "platform": {
-              "name": "Base",
-              "coin": {
-                "id": "27716",
-                "name": "Base",
-                "symbol": "-",
-                "slug": "base"
-              }
-            }
-          }
-        ],
-        "infinite_supply": false
-      },
-      "43072": {
-        "id": 43072,
-        "name": "iShares Core S&P 500 ETF (Derivatives)",
-        "symbol": "IVV",
-        "category": "token",
-        "slug": "ishares-core-s-p-500-etf-derivatives",
-        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/43072.png",
-        "subreddit": "",
-        "tag-names": [
-          "DeFi",
-          "Tokenized Stock",
-          "… 5 more"
-        ],
-        "tag-groups": [
-          "CATEGORY",
-          "CATEGORY",
-          "… 5 more"
-        ],
-        "platform": null,
-        "twitter_username": "",
-        "is_hidden": 0,
-        "infinite_supply": false
-      },
-      "43073": {
-        "id": 43073,
-        "name": "Taiwan Semiconductor Manufacturing Co Ltd (Derivatives)",
-        "symbol": "2330",
-        "category": "token",
-        "slug": "taiwan-semiconductor-manufacturing-co-ltd-derivatives",
-        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/43073.png",
-        "subreddit": "",
-        "tag-names": [
-          "DeFi",
-          "Tokenized Stock",
-          "… 5 more"
-        ],
-        "tag-groups": [
-          "CATEGORY",
-          "CATEGORY",
-          "… 5 more"
-        ],
-        "platform": null,
-        "twitter_username": "",
-        "is_hidden": 0,
-        "infinite_supply": false
+        "infinite_supply": true
       }
     },
     "status": {
-      "timestamp": "2026-12-17T09:55:29.545Z",
+      "timestamp": "2026-12-18T05:27:25.511Z",
       "error_code": 0,
       "error_message": null,
-      "elapsed": 36,
+      "elapsed": 6,
       "credit_count": 1,
       "notice": null
     }
