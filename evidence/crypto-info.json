@@ -1,17 +1,17 @@
 {
-  "request": "GET https://pro-api.coinmarketcap.com/v2/cryptocurrency/info?id=43080&skip_invalid=true&aux=logo%2Cplatform",
+  "request": "GET https://pro-api.coinmarketcap.com/v2/cryptocurrency/info?id=43083%2C43082&skip_invalid=true&aux=logo%2Cplatform",
   "headers": {
     "X-CMC_PRO_API_KEY": "<redacted>"
   },
   "response": {
     "data": {
-      "43080": {
-        "id": 43080,
-        "name": "Bilibili tokenized stock (xStock)",
-        "symbol": "BILIx",
+      "43082": {
+        "id": 43082,
+        "name": "Walt Disney tokenized stock (xStock)",
+        "symbol": "DISx",
         "category": "token",
-        "slug": "bilibili-tokenized-stock-xstock",
-        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/43080.png",
+        "slug": "walt-disney-tokenized-stock-xstock",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/43082.png",
         "subreddit": "",
         "tag-names": [
           "DeFi",
@@ -28,13 +28,13 @@
           "name": "Ethereum",
           "symbol": "ETH",
           "slug": "ethereum",
-          "token_address": "0x3bDC0A42d9e1c64E9A95f0F3C4515B486b466360"
+          "token_address": "0xb07F6ED1496Aa9bb751Dc3cB901328Dc08A64ac4"
         },
         "twitter_username": "xStocksFi",
         "is_hidden": 0,
         "contract_address": [
           {
-            "contract_address": "0x3bDC0A42d9e1c64E9A95f0F3C4515B486b466360",
+            "contract_address": "0xb07F6ED1496Aa9bb751Dc3cB901328Dc08A64ac4",
             "platform": {
               "name": "Ethereum",
               "coin": {
@@ -46,7 +46,63 @@
             }
           },
           {
-            "contract_address": "0x3bDC0A42d9e1c64E9A95f0F3C4515B486b466360",
+            "contract_address": "0xb07F6ED1496Aa9bb751Dc3cB901328Dc08A64ac4",
+            "platform": {
+              "name": "BNB Smart Chain (BEP20)",
+              "coin": {
+                "id": "1839",
+                "name": "BNB",
+                "symbol": "BNB",
+                "slug": "bnb"
+              }
+            }
+          },
+          "… 1 more"
+        ],
+        "infinite_supply": true
+      },
+      "43083": {
+        "id": 43083,
+        "name": "Trump Media & Technology Group tokenized stock (xStock)",
+        "symbol": "DJTx",
+        "category": "token",
+        "slug": "trump-media-technology-group-tokenized-stock-xstock",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/43083.png",
+        "subreddit": "",
+        "tag-names": [
+          "DeFi",
+          "Ethereum Ecosystem",
+          "… 7 more"
+        ],
+        "tag-groups": [
+          "CATEGORY",
+          "PLATFORM",
+          "… 7 more"
+        ],
+        "platform": {
+          "id": "1027",
+          "name": "Ethereum",
+          "symbol": "ETH",
+          "slug": "ethereum",
+          "token_address": "0x90216E923D43b8840D7164634aA9267313058e42"
+        },
+        "twitter_username": "xStocksFi",
+        "is_hidden": 0,
+        "contract_address": [
+          {
+            "contract_address": "0x90216E923D43b8840D7164634aA9267313058e42",
+            "platform": {
+              "name": "Ethereum",
+              "coin": {
+                "id": "1027",
+                "name": "Ethereum",
+                "symbol": "ETH",
+                "slug": "ethereum"
+              }
+            }
+          },
+          {
+            "contract_address": "0x90216E923D43b8840D7164634aA9267313058e42",
             "platform": {
               "name": "BNB Smart Chain (BEP20)",
               "coin": {
@@ -63,7 +119,7 @@
       }
     },
     "status": {
-      "timestamp": "2026-12-18T05:27:25.511Z",
+      "timestamp": "2026-12-18T12:50:13.533Z",
       "error_code": 0,
       "error_message": null,
       "elapsed": 6,
