@@ -1,128 +1,61 @@
 {
-  "request": "GET https://pro-api.coinmarketcap.com/v2/cryptocurrency/info?id=43083%2C43082&skip_invalid=true&aux=logo%2Cplatform",
+  "request": "GET https://pro-api.coinmarketcap.com/v2/cryptocurrency/info?id=42003&skip_invalid=true&aux=logo%2Cplatform",
   "headers": {
     "X-CMC_PRO_API_KEY": "<redacted>"
   },
   "response": {
     "data": {
-      "43082": {
-        "id": 43082,
-        "name": "Walt Disney tokenized stock (xStock)",
-        "symbol": "DISx",
+      "42003": {
+        "id": 42003,
+        "name": "WhiteFiber Tokenized Stock (Robinhood)",
+        "symbol": "WYFI",
         "category": "token",
-        "slug": "walt-disney-tokenized-stock-xstock",
-        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/43082.png",
+        "slug": "whitefiber-tokenized-stock-robinhood",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/42003.png",
         "subreddit": "",
         "tag-names": [
           "DeFi",
-          "Ethereum Ecosystem",
-          "… 7 more"
+          "Tokenized Stock",
+          "… 3 more"
         ],
         "tag-groups": [
           "CATEGORY",
-          "PLATFORM",
-          "… 7 more"
-        ],
-        "platform": {
-          "id": "1027",
-          "name": "Ethereum",
-          "symbol": "ETH",
-          "slug": "ethereum",
-          "token_address": "0xb07F6ED1496Aa9bb751Dc3cB901328Dc08A64ac4"
-        },
-        "twitter_username": "xStocksFi",
-        "is_hidden": 0,
-        "contract_address": [
-          {
-            "contract_address": "0xb07F6ED1496Aa9bb751Dc3cB901328Dc08A64ac4",
-            "platform": {
-              "name": "Ethereum",
-              "coin": {
-                "id": "1027",
-                "name": "Ethereum",
-                "symbol": "ETH",
-                "slug": "ethereum"
-              }
-            }
-          },
-          {
-            "contract_address": "0xb07F6ED1496Aa9bb751Dc3cB901328Dc08A64ac4",
-            "platform": {
-              "name": "BNB Smart Chain (BEP20)",
-              "coin": {
-                "id": "1839",
-                "name": "BNB",
-                "symbol": "BNB",
-                "slug": "bnb"
-              }
-            }
-          },
-          "… 1 more"
-        ],
-        "infinite_supply": true
-      },
-      "43083": {
-        "id": 43083,
-        "name": "Trump Media & Technology Group tokenized stock (xStock)",
-        "symbol": "DJTx",
-        "category": "token",
-        "slug": "trump-media-technology-group-tokenized-stock-xstock",
-        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/43083.png",
-        "subreddit": "",
-        "tag-names": [
-          "DeFi",
-          "Ethereum Ecosystem",
-          "… 7 more"
-        ],
-        "tag-groups": [
           "CATEGORY",
-          "PLATFORM",
-          "… 7 more"
+          "… 3 more"
         ],
         "platform": {
-          "id": "1027",
-          "name": "Ethereum",
-          "symbol": "ETH",
-          "slug": "ethereum",
-          "token_address": "0x90216E923D43b8840D7164634aA9267313058e42"
+          "id": "40670",
+          "name": "Robinhood",
+          "symbol": "-",
+          "slug": "robinhood-placeholder",
+          "token_address": "0x9e7abd3c9139d14e4c86dce0e455aab7a0c2fb3e"
         },
-        "twitter_username": "xStocksFi",
+        "twitter_username": "RobinhoodCrypto",
         "is_hidden": 0,
         "contract_address": [
           {
-            "contract_address": "0x90216E923D43b8840D7164634aA9267313058e42",
+            "contract_address": "0x9e7abd3c9139d14e4c86dce0e455aab7a0c2fb3e",
             "platform": {
-              "name": "Ethereum",
+              "name": "Robinhood Chain",
               "coin": {
-                "id": "1027",
-                "name": "Ethereum",
-                "symbol": "ETH",
-                "slug": "ethereum"
+                "id": "40670",
+                "name": "Robinhood",
+                "symbol": "-",
+                "slug": "robinhood-placeholder"
               }
             }
-          },
-          {
-            "contract_address": "0x90216E923D43b8840D7164634aA9267313058e42",
-            "platform": {
-              "name": "BNB Smart Chain (BEP20)",
-              "coin": {
-                "id": "1839",
-                "name": "BNB",
-                "symbol": "BNB",
-                "slug": "bnb"
-              }
-            }
-          },
-          "… 1 more"
+          }
         ],
-        "infinite_supply": true
+        "self_reported_circulating_supply": 14560,
+        "self_reported_market_cap": 162448.22181534607,
+        "infinite_supply": false
       }
     },
     "status": {
-      "timestamp": "2026-12-18T12:50:13.533Z",
+      "timestamp": "2026-12-20T12:21:19.762Z",
       "error_code": 0,
       "error_message": null,
-      "elapsed": 6,
+      "elapsed": 169,
       "credit_count": 1,
       "notice": null
     }
