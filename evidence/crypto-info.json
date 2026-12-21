@@ -1,17 +1,60 @@
 {
-  "request": "GET https://pro-api.coinmarketcap.com/v2/cryptocurrency/info?id=42003&skip_invalid=true&aux=logo%2Cplatform",
+  "request": "GET https://pro-api.coinmarketcap.com/v2/cryptocurrency/info?id=43088%2C43086&skip_invalid=true&aux=logo%2Cplatform",
   "headers": {
     "X-CMC_PRO_API_KEY": "<redacted>"
   },
   "response": {
     "data": {
-      "42003": {
-        "id": 42003,
-        "name": "WhiteFiber Tokenized Stock (Robinhood)",
-        "symbol": "WYFI",
+      "43086": {
+        "id": 43086,
+        "name": "GraniteShares 2x Long NVDA ETF Tokenized bStocks",
+        "symbol": "NVDLB",
         "category": "token",
-        "slug": "whitefiber-tokenized-stock-robinhood",
-        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/42003.png",
+        "slug": "graniteshares-2x-long-nvda-etf-tokenized-bstocks",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/43086.png",
+        "subreddit": "",
+        "tag-names": [
+          "DeFi",
+          "Tokenized Stock",
+          "… 5 more"
+        ],
+        "tag-groups": [
+          "CATEGORY",
+          "CATEGORY",
+          "… 5 more"
+        ],
+        "platform": {
+          "id": "1839",
+          "name": "BNB",
+          "symbol": "BNB",
+          "slug": "bnb",
+          "token_address": "0x7b0db77de2be91c91c7ee7622ffcd2b6e9bf57b1"
+        },
+        "twitter_username": "",
+        "is_hidden": 0,
+        "contract_address": [
+          {
+            "contract_address": "0x7b0db77de2be91c91c7ee7622ffcd2b6e9bf57b1",
+            "platform": {
+              "name": "BNB Smart Chain (BEP20)",
+              "coin": {
+                "id": "1839",
+                "name": "BNB",
+                "symbol": "BNB",
+                "slug": "bnb"
+              }
+            }
+          }
+        ],
+        "infinite_supply": false
+      },
+      "43088": {
+        "id": 43088,
+        "name": "Boeing co (Derivatives)",
+        "symbol": "BA",
+        "category": "token",
+        "slug": "boeing-co-derivatives",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/43088.png",
         "subreddit": "",
         "tag-names": [
           "DeFi",
@@ -23,39 +66,17 @@
           "CATEGORY",
           "… 3 more"
         ],
-        "platform": {
-          "id": "40670",
-          "name": "Robinhood",
-          "symbol": "-",
-          "slug": "robinhood-placeholder",
-          "token_address": "0x9e7abd3c9139d14e4c86dce0e455aab7a0c2fb3e"
-        },
-        "twitter_username": "RobinhoodCrypto",
+        "platform": null,
+        "twitter_username": "",
         "is_hidden": 0,
-        "contract_address": [
-          {
-            "contract_address": "0x9e7abd3c9139d14e4c86dce0e455aab7a0c2fb3e",
-            "platform": {
-              "name": "Robinhood Chain",
-              "coin": {
-                "id": "40670",
-                "name": "Robinhood",
-                "symbol": "-",
-                "slug": "robinhood-placeholder"
-              }
-            }
-          }
-        ],
-        "self_reported_circulating_supply": 14560,
-        "self_reported_market_cap": 162448.22181534607,
         "infinite_supply": false
       }
     },
     "status": {
-      "timestamp": "2026-12-20T12:21:19.762Z",
+      "timestamp": "2026-12-21T21:05:51.109Z",
       "error_code": 0,
       "error_message": null,
-      "elapsed": 169,
+      "elapsed": 6,
       "credit_count": 1,
       "notice": null
     }
