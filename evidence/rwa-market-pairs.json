@@ -5,10 +5,10 @@
   },
   "response": {
     "status": {
-      "timestamp": "2026-12-23T01:26:46.323Z",
+      "timestamp": "2026-12-23T10:06:00.663Z",
       "error_code": "1006",
-      "error_message": "Your API Key subscription plan doesn't support this endpoint.",
-      "elapsed": 1,
+      "error_message": "Your plan does not include this endpoint. It is available from the Standard plan. Compare plans and upgrade: https://coinmarketcap.com/api/pricing/",
+      "elapsed": 0,
       "credit_count": 0
     }
   }

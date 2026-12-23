@@ -1,40 +1,17 @@
 {
-  "request": "GET https://pro-api.coinmarketcap.com/v2/cryptocurrency/info?id=42377%2C43081&skip_invalid=true&aux=logo%2Cplatform",
+  "request": "GET https://pro-api.coinmarketcap.com/v2/cryptocurrency/info?id=43093%2C43094&skip_invalid=true&aux=logo%2Cplatform",
   "headers": {
     "X-CMC_PRO_API_KEY": "<redacted>"
   },
   "response": {
     "data": {
-      "42377": {
-        "id": 42377,
-        "name": "Critical Metals Corp (Derivatives)",
-        "symbol": "CRML",
+      "43093": {
+        "id": 43093,
+        "name": "MercadoLibre Inc tokenized stock (xStock)",
+        "symbol": "MELIx",
         "category": "token",
-        "slug": "critical-metals-corp-derivatives",
-        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/42377.png",
-        "subreddit": "",
-        "tag-names": [
-          "DeFi",
-          "Tokenized Stock",
-          "… 5 more"
-        ],
-        "tag-groups": [
-          "CATEGORY",
-          "CATEGORY",
-          "… 5 more"
-        ],
-        "platform": null,
-        "twitter_username": "",
-        "is_hidden": 0,
-        "infinite_supply": false
-      },
-      "43081": {
-        "id": 43081,
-        "name": "Critical Metals tokenized stock (xStock)",
-        "symbol": "CRMLx",
-        "category": "token",
-        "slug": "critical-metals-tokenized-stock-xstock",
-        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/43081.png",
+        "slug": "mercadolibre-inc-tokenized-stock-xstock",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/43093.png",
         "subreddit": "",
         "tag-names": [
           "DeFi",
@@ -51,13 +28,13 @@
           "name": "Ethereum",
           "symbol": "ETH",
           "slug": "ethereum",
-          "token_address": "0x0D855b5095A962AAbF99f7B405Ec394935aAe49f"
+          "token_address": "0xEDb6700ADF61873A59507d0053EE773917DB69dc"
         },
         "twitter_username": "xStocksFi",
         "is_hidden": 0,
         "contract_address": [
           {
-            "contract_address": "0x0D855b5095A962AAbF99f7B405Ec394935aAe49f",
+            "contract_address": "0xEDb6700ADF61873A59507d0053EE773917DB69dc",
             "platform": {
               "name": "Ethereum",
               "coin": {
@@ -69,7 +46,63 @@
             }
           },
           {
-            "contract_address": "0x0D855b5095A962AAbF99f7B405Ec394935aAe49f",
+            "contract_address": "0xEDb6700ADF61873A59507d0053EE773917DB69dc",
+            "platform": {
+              "name": "BNB Smart Chain (BEP20)",
+              "coin": {
+                "id": "1839",
+                "name": "BNB",
+                "symbol": "BNB",
+                "slug": "bnb"
+              }
+            }
+          },
+          "… 1 more"
+        ],
+        "infinite_supply": true
+      },
+      "43094": {
+        "id": 43094,
+        "name": "Occidental Petroleum tokenized stock (xStock)",
+        "symbol": "OXYx",
+        "category": "token",
+        "slug": "occidental-petroleum-tokenized-stock-xstock",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/43094.png",
+        "subreddit": "",
+        "tag-names": [
+          "DeFi",
+          "Ethereum Ecosystem",
+          "… 7 more"
+        ],
+        "tag-groups": [
+          "CATEGORY",
+          "PLATFORM",
+          "… 7 more"
+        ],
+        "platform": {
+          "id": "1027",
+          "name": "Ethereum",
+          "symbol": "ETH",
+          "slug": "ethereum",
+          "token_address": "0x7758b37789015B5E8036e44F82De5f4871E648bB"
+        },
+        "twitter_username": "xStocksFi",
+        "is_hidden": 0,
+        "contract_address": [
+          {
+            "contract_address": "0x7758b37789015B5E8036e44F82De5f4871E648bB",
+            "platform": {
+              "name": "Ethereum",
+              "coin": {
+                "id": "1027",
+                "name": "Ethereum",
+                "symbol": "ETH",
+                "slug": "ethereum"
+              }
+            }
+          },
+          {
+            "contract_address": "0x7758b37789015B5E8036e44F82De5f4871E648bB",
             "platform": {
               "name": "BNB Smart Chain (BEP20)",
               "coin": {
@@ -86,10 +119,10 @@
       }
     },
     "status": {
-      "timestamp": "2026-12-22T19:22:26.367Z",
+      "timestamp": "2026-12-23T10:05:58.664Z",
       "error_code": 0,
       "error_message": null,
-      "elapsed": 37,
+      "elapsed": 10,
       "credit_count": 1,
       "notice": null
     }
