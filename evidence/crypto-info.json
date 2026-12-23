@@ -1,128 +1,39 @@
 {
-  "request": "GET https://pro-api.coinmarketcap.com/v2/cryptocurrency/info?id=43093%2C43094&skip_invalid=true&aux=logo%2Cplatform",
+  "request": "GET https://pro-api.coinmarketcap.com/v2/cryptocurrency/info?id=43095&skip_invalid=true&aux=logo%2Cplatform",
   "headers": {
     "X-CMC_PRO_API_KEY": "<redacted>"
   },
   "response": {
     "data": {
-      "43093": {
-        "id": 43093,
-        "name": "MercadoLibre Inc tokenized stock (xStock)",
-        "symbol": "MELIx",
+      "43095": {
+        "id": 43095,
+        "name": "JD.Com Inc HKEX:9618 (Derivatives)",
+        "symbol": "JD",
         "category": "token",
-        "slug": "mercadolibre-inc-tokenized-stock-xstock",
-        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/43093.png",
+        "slug": "jdcom-inc-hkex-9618-derivatives",
+        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/43095.png",
         "subreddit": "",
         "tag-names": [
           "DeFi",
-          "Ethereum Ecosystem",
-          "… 7 more"
+          "Tokenized Stock",
+          "… 5 more"
         ],
         "tag-groups": [
           "CATEGORY",
-          "PLATFORM",
-          "… 7 more"
-        ],
-        "platform": {
-          "id": "1027",
-          "name": "Ethereum",
-          "symbol": "ETH",
-          "slug": "ethereum",
-          "token_address": "0xEDb6700ADF61873A59507d0053EE773917DB69dc"
-        },
-        "twitter_username": "xStocksFi",
-        "is_hidden": 0,
-        "contract_address": [
-          {
-            "contract_address": "0xEDb6700ADF61873A59507d0053EE773917DB69dc",
-            "platform": {
-              "name": "Ethereum",
-              "coin": {
-                "id": "1027",
-                "name": "Ethereum",
-                "symbol": "ETH",
-                "slug": "ethereum"
-              }
-            }
-          },
-          {
-            "contract_address": "0xEDb6700ADF61873A59507d0053EE773917DB69dc",
-            "platform": {
-              "name": "BNB Smart Chain (BEP20)",
-              "coin": {
-                "id": "1839",
-                "name": "BNB",
-                "symbol": "BNB",
-                "slug": "bnb"
-              }
-            }
-          },
-          "… 1 more"
-        ],
-        "infinite_supply": true
-      },
-      "43094": {
-        "id": 43094,
-        "name": "Occidental Petroleum tokenized stock (xStock)",
-        "symbol": "OXYx",
-        "category": "token",
-        "slug": "occidental-petroleum-tokenized-stock-xstock",
-        "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/43094.png",
-        "subreddit": "",
-        "tag-names": [
-          "DeFi",
-          "Ethereum Ecosystem",
-          "… 7 more"
-        ],
-        "tag-groups": [
           "CATEGORY",
-          "PLATFORM",
-          "… 7 more"
+          "… 5 more"
         ],
-        "platform": {
-          "id": "1027",
-          "name": "Ethereum",
-          "symbol": "ETH",
-          "slug": "ethereum",
-          "token_address": "0x7758b37789015B5E8036e44F82De5f4871E648bB"
-        },
-        "twitter_username": "xStocksFi",
+        "platform": null,
+        "twitter_username": "",
         "is_hidden": 0,
-        "contract_address": [
-          {
-            "contract_address": "0x7758b37789015B5E8036e44F82De5f4871E648bB",
-            "platform": {
-              "name": "Ethereum",
-              "coin": {
-                "id": "1027",
-                "name": "Ethereum",
-                "symbol": "ETH",
-                "slug": "ethereum"
-              }
-            }
-          },
-          {
-            "contract_address": "0x7758b37789015B5E8036e44F82De5f4871E648bB",
-            "platform": {
-              "name": "BNB Smart Chain (BEP20)",
-              "coin": {
-                "id": "1839",
-                "name": "BNB",
-                "symbol": "BNB",
-                "slug": "bnb"
-              }
-            }
-          },
-          "… 1 more"
-        ],
-        "infinite_supply": true
+        "infinite_supply": false
       }
     },
     "status": {
-      "timestamp": "2026-12-23T10:05:58.664Z",
+      "timestamp": "2026-12-23T19:01:36.607Z",
       "error_code": 0,
       "error_message": null,
-      "elapsed": 10,
+      "elapsed": 8,
       "credit_count": 1,
       "notice": null
     }
