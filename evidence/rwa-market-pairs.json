@@ -5,7 +5,7 @@
   },
   "response": {
     "status": {
-      "timestamp": "2026-12-24T18:46:35.460Z",
+      "timestamp": "2026-12-25T01:22:21.640Z",
       "error_code": "1006",
       "error_message": "Your plan does not include this endpoint. It is available from the Standard plan. Compare plans and upgrade: https://coinmarketcap.com/api/pricing/",
       "elapsed": 1,

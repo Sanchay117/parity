@@ -1,5 +1,5 @@
 {
-  "request": "GET https://pro-api.coinmarketcap.com/v5/real-world-assets/quotes/latest?rwa_id=1%2C2%2C115%2C9%2C118%2C4%2C114%2C86%2C14%2C12%2C20%2C48%2C141%2C7750%2C187%2C254%2C10%2C3%2C211%2C82%2C6%2C242%2C3066%2C8065%2C87%2C13%2C205%2C7%2C125%2C7712%2C70%2C8%2C219%2C204%2C24%2C7751%2C95%2C84%2C175%2C181%2C96%2C63%2C25%2C89%2C1062%2C120%2C94%2C116%2C53%2C229%2C243%2C131%2C188%2C5289%2C4789%2C26%2C124%2C189%2C191%2C42%2C251%2C183%2C6206%2C5699%2C37%2C103%2C119%2C127%2C5000%2C11%2C7733%2C511%2C232%2C148%2C140%2C443%2C971%2C75%2C1847%2C5186%2C108%2C466%2C54%2C190%2C44%2C153%2C200%2C297%2C22%2C196%2C1588%2C250%2C65%2C31%2C15%2C93%2C1164%2C247%2C68%2C90",
+  "request": "GET https://pro-api.coinmarketcap.com/v5/real-world-assets/quotes/latest?rwa_id=1%2C2%2C115%2C9%2C118%2C4%2C114%2C86%2C12%2C14%2C20%2C48%2C141%2C7750%2C187%2C254%2C10%2C3%2C211%2C82%2C6%2C242%2C3066%2C87%2C8065%2C13%2C205%2C7%2C125%2C7712%2C70%2C8%2C219%2C204%2C24%2C95%2C84%2C7751%2C181%2C175%2C96%2C63%2C25%2C89%2C1062%2C120%2C94%2C116%2C53%2C229%2C243%2C131%2C188%2C4789%2C26%2C124%2C189%2C191%2C42%2C251%2C183%2C6206%2C37%2C103%2C5699%2C5289%2C119%2C127%2C5000%2C11%2C7733%2C148%2C511%2C140%2C232%2C443%2C1847%2C971%2C75%2C108%2C466%2C190%2C153%2C200%2C44%2C54%2C297%2C5186%2C22%2C196%2C1588%2C250%2C65%2C31%2C15%2C93%2C247%2C90%2C68%2C5704",
   "headers": {
     "X-CMC_PRO_API_KEY": "<redacted>"
   },
@@ -14,40 +14,40 @@
             {
               "symbol": "USD",
               "crypto_id": 2781,
-              "average_tokenized_price": 3616.339113177488,
-              "tokenized_market_cap": 4378122096.355483,
-              "tokenized_volume_24h": 169130185.94254276,
-              "last_updated": "2026-12-24T18:44:04.000Z"
+              "average_tokenized_price": 3614.762653661207,
+              "tokenized_market_cap": 4376445404.997057,
+              "tokenized_volume_24h": 159111495.67599833,
+              "last_updated": "2026-12-25T01:20:05.000Z"
             }
           ],
           "rwa_id": 1,
           "asset_type": "commodity",
           "rwa_rank": 1,
           "has_tokens": true,
-          "average_tokenized_price": 3616.339113177488,
-          "tokenized_market_cap": 4378122096.355483,
-          "tokenized_volume_24h": 169130185.94254276,
-          "last_updated": "2026-12-24T18:45:11.270Z",
+          "average_tokenized_price": 3614.762653661207,
+          "tokenized_market_cap": 4376445404.997057,
+          "tokenized_volume_24h": 159111495.67599833,
+          "last_updated": "2026-12-25T01:20:11.221Z",
           "tokens": [
             {
               "symbol": "PAXG",
               "name": "PAX Gold",
-              "price": 3612.1598735896578,
+              "price": 3610.282848408351,
               "crypto_id": 4705,
               "issuer_id": "68904c24abae9b5b9fb35815",
               "issuer_name": "Paxos",
-              "market_cap": 1565209809.9914138,
-              "volume_24h": 48884799.614885196
+              "market_cap": 1564400073.5979805,
+              "volume_24h": 47811670.35045098
             },
             {
               "symbol": "XAUt",
               "name": "Tether Gold",
-              "price": 3620.1498797436584,
+              "price": 3619.2793480745704,
               "crypto_id": 5176,
               "issuer_id": "68904e9cabae9b5b9fb358ac",
               "issuer_name": "Tether Holdings",
-              "market_cap": 2713025627.017584,
-              "volume_24h": 118805610.658061
+              "market_cap": 2712373230.071098,
+              "volume_24h": 110125076.82386036
             },
             "… 5 more"
           ],
@@ -61,30 +61,30 @@
             {
               "symbol": "USD",
               "crypto_id": 2781,
-              "average_tokenized_price": 141.30680009338232,
-              "tokenized_market_cap": 436191684.35122246,
-              "tokenized_volume_24h": 140104987.58392036,
-              "last_updated": "2026-12-24T18:44:04.000Z"
+              "average_tokenized_price": 140.75792274555607,
+              "tokenized_market_cap": 428965330.4294817,
+              "tokenized_volume_24h": 125739379.1891683,
+              "last_updated": "2026-12-25T01:20:05.000Z"
             }
           ],
           "rwa_id": 2,
           "asset_type": "stock",
           "rwa_rank": 5,
           "has_tokens": true,
-          "average_tokenized_price": 141.30680009338232,
-          "tokenized_market_cap": 436191684.35122246,
-          "tokenized_volume_24h": 140104987.58392036,
-          "last_updated": "2026-12-24T18:45:11.276Z",
+          "average_tokenized_price": 140.75792274555607,
+          "tokenized_market_cap": 428965330.4294817,
+          "tokenized_volume_24h": 125739379.1891683,
+          "last_updated": "2026-12-25T01:20:11.225Z",
           "tokens": [
             {
               "symbol": "NVDAX",
               "name": "NVIDIA tokenized stock (xStock)",
-              "price": 141.24911472825804,
+              "price": 140.8863499999094,
               "crypto_id": 36992,
               "issuer_id": "6878977dcbbf471de3366e85",
               "issuer_name": "Backed Assets",
-              "market_cap": 157009579.92756307,
-              "volume_24h": 20410581.218017835
+              "market_cap": 156606231.41403753,
+              "volume_24h": 16823511.176919505
             },
             {
               "symbol": "NVDA.D",
@@ -114,10 +114,10 @@
       ]
     },
     "status": {
-      "timestamp": "2026-12-24T18:45:17.736Z",
+      "timestamp": "2026-12-25T01:21:05.959Z",
       "error_code": "0",
       "error_message": "",
-      "elapsed": 15,
+      "elapsed": 14,
       "credit_count": 1
     }
   }
